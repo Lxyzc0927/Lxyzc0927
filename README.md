@@ -53,6 +53,13 @@
 
 **04 · 05 · 06** — 席位已留，尚未落笔。
 
+### 配色方案预览
+
+当前主页使用方案 A「宣纸暮色」。另外两套完整预览可在仓库中查看：
+
+- [方案 B · 夜航星轨](previews/B-night-voyage/README.md)
+- [方案 C · 霜阶微雪](previews/C-frost-copper/README.md)
+
 ## 其他足迹
 
 <details>
