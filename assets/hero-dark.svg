@@ -12,4 +12,4 @@
   <text x="56" y="150" fill="#ede6d6" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-style="italic" letter-spacing="2">twilight</text>
   <text x="58" y="181" fill="#a9b3a8" font-family="Consolas, monospace" font-size="18" letter-spacing="1">Lxyzc0927 · since 2023</text>
   <g stroke="#c9a45c" stroke-width="1" opacity=".65"><path d="M44 234v6"/><path d="M56 231v6"/><path d="M68 228v6"/><path d="M80 234v6"/><path d="M92 231v6"/><path d="M104 228v6"/><path d="M116 234v6"/><path d="M128 231v6"/><path d="M140 228v6"/><path d="M152 234v6"/><path d="M164 231v6"/><path d="M176 228v6"/></g>
-</svg>
+<path id="hero-glow" d="M90 120h120" stroke="#ffffff" stroke-width="3" opacity="0" stroke-linecap="round"><animate attributeName="opacity" values="0;0.18;0" dur="9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;680 0;0 0" dur="9s" repeatCount="indefinite"/></path></svg>
