@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 96" width="896" height="96" role="img" aria-labelledby="colophon-light-title colophon-light-desc">
+  <title id="colophon-light-title">半轮落日与水波徽记</title>
+  <desc id="colophon-light-desc">半轮落日与水波的个人徽记。</desc>
+  <rect width="896" height="96" rx="14" fill="#f4efe3"/>
+  <path d="M180 48h180M536 48h180" stroke="#5e6a65" stroke-width="1"/><circle cx="180" cy="48" r="2" fill="#c9a45c"/><circle cx="716" cy="48" r="2" fill="#c9a45c"/><path d="M392 48a48 48 0 0 1 96 0" fill="#be622e" opacity=".85"/><path d="M386 58q55-24 110 0M374 72q67-32 134 0" fill="none" stroke="#be622e" stroke-width="1.5" opacity=".65"/>
+</svg>

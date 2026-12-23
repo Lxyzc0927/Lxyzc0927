@@ -1,61 +1,73 @@
 <div align="center">
 
-# twilight_20200927
+<a href="https://shisanerliu.party/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2">
+    <img src="assets/hero-light.svg?v=2" alt="暮色五线谱横幅：五线谱线与半轮落日交汇，星轨弧线升起，落雪光点散布。" width="896">
+  </picture>
+</a>
 
-### 构建工具、音乐软件与自动化体验
-
-<a href="https://github.com/Lxyzc0927?tab=followers"><img src="https://img.shields.io/github/followers/Lxyzc0927?style=flat-square&logo=github&label=Followers" alt="Followers"></a>
-<a href="https://github.com/Lxyzc0927?tab=repositories"><img src="https://img.shields.io/github/stars/Lxyzc0927?style=flat-square&logo=github&label=Stars" alt="Stars"></a>
-<a href="https://github.com/Lxyzc0927"><img src="https://komarev.com/ghpvc/?username=Lxyzc0927&style=flat-square&color=blueviolet" alt="Profile views"></a>
+> 你是人间烟火不自知，我在俗世仰望应如是。
 
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=22&pause=900&color=7C3AED&center=true&vCenter=true&width=680&lines=Welcome+to+my+GitHub;TypeScript+%7C+Python+%7C+JavaScript+%7C+C%2B%2B;Build+small+tools%2C+make+music%2C+keep+learning" alt="Typing animation" />
-</div>
+我是 **twilight**（`twilight_20200927`），喜欢把音乐、乐谱和日常里的小麻烦，做成自己愿意每天打开的工具。写代码的时间不算长，但习惯把细节磨到顺手为止：谱面要准，按钮要静，用不上的功能就删掉。
 
-## 关于我
+## 作品
 
-- 目前专注于 **Score Studio**、Web 工具和桌面自动化
-- 喜欢把复杂流程拆成可复用、可验证的小工具
-- 也在探索音乐软件、交互设计与 AI 辅助开发
-- 个人网站：[shisanerliu.party](https://shisanerliu.party)
+<a href="https://github.com/Lxyzc0927/Score-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-01-dark.svg?v=2"><img src="assets/card-01-light.svg?v=2" alt="项目 01 Astra Score Studio 卡片：五线谱与抽象琴键条。" width="896"></picture></a>
 
-## 精选项目
+### 01 · Astra Score Studio — 五线谱与 88 键同步的乐谱工作台
 
-| 项目 | 简介 |
-| --- | --- |
-| [Score-Studio](https://github.com/Lxyzc0927/Score-Studio) | 五线谱与 88 键钢琴同步播放、分谱练习和多声部混音 |
-| [Banner](https://github.com/Lxyzc0927/Banner) | 全栈项目与任务管理工具 |
-| [Code](https://github.com/Lxyzc0927/Code) | 算法、竞赛与实验代码合集 |
-| [luogu](https://github.com/ex-twilight/luogu) | 个人编程练习与题解项目 |
-| [个人网站](https://shisanerliu.party) | 在线主页与作品展示 |
+五线谱与钢琴键盘同步滚动播放，支持 MusicXML / MXL / MIDI 导入、分谱练习、多声部混音、A–B 循环与变速。网页版带内置合成器与通用音库；本机版可直连 FL Studio、VST3 与 Kontakt 8。
 
-## 技术栈
+`JavaScript · Node.js 20+` `Python` `MusicXML / MIDI` `分谱练习` `多声部混音`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,java,vue,nodejs,react,html,css,git,github" alt="Tech stack" />
-</p>
+> 因 AI 功能过于累赘，已移除 AI 模块。看谱与练琴，不需要先配置模型或 API 密钥。
 
-## GitHub 动态
+[仓库](https://github.com/Lxyzc0927/Score-Studio) · [在线体验](https://score.shisanerliu.party/)
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lxyzc0927&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lxyzc0927&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
-</div>
+<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg?v=2"><img src="assets/card-02-light.svg?v=2" alt="项目 02 暂放 Stow 卡片：三条收件条与等宽取件码示意。" width="896"></picture></a>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Lxyzc0927&hide_border=true&theme=transparent" alt="GitHub streak" />
-</div>
+### 02 · 暂放 / Stow — 纯离线、零外部权限的临时收件箱
 
-## 最近活动
+面向 Android 10+ / OriginOS 6，用来临时收下取件码、车位号、链接和单张图片。系统分享导入，取件码与车位号等宽放大、一键复制；到期自动清理，收走后归档。独立加密区使用随机盐、`PBKDF2WithHmacSHA256` 与 3 个密保问题。Release APK 约 3.14 MB，不申请 `INTERNET`、存储、通知、定位或短信权限。
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Lxyzc0927&hide_border=true&area=true&theme=github-compact)
+与 [phhde2006](https://github.com/phhde2006) 共创：项目理念与初版模板由对方提出并搭建，我负责功能完善、新增功能与真机测试。
 
-## 许可证
+`Kotlin` `Android 10+` `OriginOS 6` `零外部权限` `纯离线`
 
-我的自有项目采用 [MITNC-1.0](https://github.com/the-shop/mitnc)（MIT + NO CLAUDE License）。第三方代码、依赖和原始许可证声明继续按其各自条款执行。
+[仓库](https://github.com/phhde2006/stow)
 
-<div align="center">
-  <sub>把想法写成代码，把代码变成可以使用的东西。</sub>
-</div>
+<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-03-dark.svg?v=2"><img src="assets/card-03-light.svg?v=2" alt="项目 03 Aurora Piano Studio 卡片：竖向渐变瀑布流条与星点。" width="896"></picture></a>
+
+### 03 · Aurora Piano Studio（暗室光河）— 钢琴瀑布流播放器
+
+与 Astra Score Studio 组成“乐谱练习 × 视觉演绎”的一对：前者管五线谱与分谱训练，后者把钢琴演奏变成可看的流水。公开仓库提供技术架构、后端设计、接口契约与部署说明，前端视觉方案与源码保持私有。
+
+`React` `Vite` `Three.js` `Web Audio` `钢琴瀑布流`
+
+[架构仓库](https://github.com/Lxyzc0927/Aurora-Piano-Studio-Architecture) · [在线体验](https://piano.shisanerliu.party/)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/seats-dark.svg?v=2"><img src="assets/seats-light.svg?v=2" alt="04 至 06 三个留白席位，空小节与休止符，第三席有朱砂小印。" width="896"></picture>
+
+**04 · 05 · 06** — 席位已留，尚未落笔。
+
+## 其他足迹
+
+<details>
+<summary>展开查看</summary>
+
+- **Banner** — XX 摩托销售管理系统 v2.0，2026 东软实习第十组，负责小程序前端与组内协作
+- **Code** — 含 CUMCM2026-A 药材烘干问题论文与图表代码，以及课程、LeetCode 和个人练习合集
+- **ex-twilight/luogu** — 编程题解练习
+
+</details>
+
+## 联系
+
+[个人网站](https://shisanerliu.party/) · [邮箱](mailto:twilight.20200927@gmail.com) · [B 站 · 落雪引逐辰](https://space.bilibili.com/525278916)
+
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/colophon-dark.svg?v=2"><img src="assets/colophon-light.svg?v=2" alt="半轮落日与水波的个人徽记。" width="896"></picture></div>
+
+<div align="center"><sub>自有项目采用 <a href="https://github.com/the-shop/mitnc">MITNC-1.0</a>（MIT + NO CLAUDE License）许可；<br>第三方代码、依赖与原始许可证声明仍按其各自条款执行。</sub></div>
