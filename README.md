@@ -55,10 +55,7 @@
 
 ### 配色方案预览
 
-当前主页使用方案 B「夜航星轨」。其他完整预览可在仓库中查看：
-
-- [方案 B · 夜航星轨](previews/B-night-voyage/README.md)
-- [方案 C · 霜阶微雪](previews/C-frost-copper/README.md)
+当前主页使用方案 B「夜航星轨」，完整素材预览见 [方案 B 目录](previews/B-night-voyage/README.md)。
 
 ## 其他足迹
 
