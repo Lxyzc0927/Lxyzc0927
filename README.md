@@ -19,6 +19,7 @@
 - 目前专注于 **Score Studio**、Web 工具和桌面自动化
 - 喜欢把复杂流程拆成可复用、可验证的小工具
 - 也在探索音乐软件、交互设计与 AI 辅助开发
+- 个人网站：[shisanerliu.party](https://shisanerliu.party)
 
 ## 精选项目
 
@@ -28,6 +29,7 @@
 | [Banner](https://github.com/Lxyzc0927/Banner) | 全栈项目与任务管理工具 |
 | [Code](https://github.com/Lxyzc0927/Code) | 算法、竞赛与实验代码合集 |
 | [luogu](https://github.com/ex-twilight/luogu) | 个人编程练习与题解项目 |
+| [个人网站](https://shisanerliu.party) | 在线主页与作品展示 |
 
 ## 技术栈
 
