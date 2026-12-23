@@ -4,8 +4,8 @@
 
 <a href="https://shisanerliu.party/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-dark.svg?v=5">
-    <img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-light.svg?v=5" alt="暮色五线谱横幅：五线谱线与半轮落日交汇，星轨弧线升起，落雪光点散布。" width="896">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-dark.svg?v=6">
+    <img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-light.svg?v=6" alt="暮色五线谱横幅：五线谱线与半轮落日交汇，星轨弧线升起，落雪光点散布。" width="896">
   </picture>
 </a>
 
@@ -17,7 +17,7 @@
 
 ## 作品
 
-<a href="https://github.com/Lxyzc0927/Score-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-light.png?v=5" alt="项目 01 Astra Score Studio 卡片：五线谱与抽象琴键条。" width="896"></picture></a>
+<a href="https://github.com/Lxyzc0927/Score-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-dark.gif?v=6"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-light.gif?v=6" alt="项目 01 Astra Score Studio 卡片：五线谱与抽象琴键条。" width="896"></picture></a>
 
 ### 01 · Astra Score Studio — 五线谱与 88 键同步的乐谱工作台
 
@@ -29,7 +29,7 @@
 
 [仓库](https://github.com/Lxyzc0927/Score-Studio) · [在线体验](https://score.shisanerliu.party/)
 
-<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-light.png?v=5" alt="项目 02 暂放 Stow 卡片：三条收件条与等宽取件码示意。" width="896"></picture></a>
+<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-dark.gif?v=6"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-light.gif?v=6" alt="项目 02 暂放 Stow 卡片：三条收件条与等宽取件码示意。" width="896"></picture></a>
 
 ### 02 · 暂放 / Stow — 纯离线、零外部权限的临时收件箱
 
@@ -41,7 +41,7 @@
 
 [仓库](https://github.com/phhde2006/stow)
 
-<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.png?v=5" alt="项目 03 Aurora Piano Studio 卡片：竖向渐变瀑布流条与星点。" width="896"></picture></a>
+<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.gif?v=6"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.gif?v=6" alt="项目 03 Aurora Piano Studio 卡片：竖向渐变瀑布流条与星点。" width="896"></picture></a>
 
 ### 03 · Aurora Piano Studio（暗室光河）— 钢琴瀑布流播放器
 
