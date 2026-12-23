@@ -41,7 +41,7 @@
 
 [仓库](https://github.com/phhde2006/stow)
 
-<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.gif?v=8"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.gif?v=8" alt="项目 03 Aurora Piano Studio 卡片：钢琴上方连续下落的彩色音符瀑布。" width="896"></picture></a>
+<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.gif?v=9"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.gif?v=9" alt="项目 03 Aurora Piano Studio 卡片：钢琴上方连续下落的彩色音符瀑布。" width="896"></picture></a>
 
 ### 03 · Aurora Piano Studio（暗室光河）— 钢琴瀑布流播放器
 
