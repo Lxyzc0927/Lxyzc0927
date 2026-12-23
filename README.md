@@ -2,8 +2,8 @@
 
 <a href="https://shisanerliu.party/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-dark.svg?v=4">
-    <img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-light.svg?v=4" alt="暮色五线谱横幅：五线谱线与半轮落日交汇，星轨弧线升起，落雪光点散布。" width="896">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-dark.svg?v=5">
+    <img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/hero-light.svg?v=5" alt="暮色五线谱横幅：五线谱线与半轮落日交汇，星轨弧线升起，落雪光点散布。" width="896">
   </picture>
 </a>
 
@@ -15,7 +15,7 @@
 
 ## 作品
 
-<a href="https://github.com/Lxyzc0927/Score-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-dark.svg?v=4"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-light.svg?v=4" alt="项目 01 Astra Score Studio 卡片：五线谱与抽象琴键条。" width="896"></picture></a>
+<a href="https://github.com/Lxyzc0927/Score-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-01-light.png?v=5" alt="项目 01 Astra Score Studio 卡片：五线谱与抽象琴键条。" width="896"></picture></a>
 
 ### 01 · Astra Score Studio — 五线谱与 88 键同步的乐谱工作台
 
@@ -27,7 +27,7 @@
 
 [仓库](https://github.com/Lxyzc0927/Score-Studio) · [在线体验](https://score.shisanerliu.party/)
 
-<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-dark.svg?v=4"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-light.svg?v=4" alt="项目 02 暂放 Stow 卡片：三条收件条与等宽取件码示意。" width="896"></picture></a>
+<a href="https://github.com/phhde2006/stow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-02-light.png?v=5" alt="项目 02 暂放 Stow 卡片：三条收件条与等宽取件码示意。" width="896"></picture></a>
 
 ### 02 · 暂放 / Stow — 纯离线、零外部权限的临时收件箱
 
@@ -39,7 +39,7 @@
 
 [仓库](https://github.com/phhde2006/stow)
 
-<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.svg?v=4"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.svg?v=4" alt="项目 03 Aurora Piano Studio 卡片：竖向渐变瀑布流条与星点。" width="896"></picture></a>
+<a href="https://piano.shisanerliu.party/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-dark.png?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/card-03-light.png?v=5" alt="项目 03 Aurora Piano Studio 卡片：竖向渐变瀑布流条与星点。" width="896"></picture></a>
 
 ### 03 · Aurora Piano Studio（暗室光河）— 钢琴瀑布流播放器
 
@@ -49,7 +49,7 @@
 
 [架构仓库](https://github.com/Lxyzc0927/Aurora-Piano-Studio-Architecture) · [在线体验](https://piano.shisanerliu.party/)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/seats-dark.svg?v=4"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/seats-light.svg?v=4" alt="04 至 06 三个留白席位，空小节与休止符，第三席有朱砂小印。" width="896"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/seats-dark.svg?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/seats-light.svg?v=5" alt="04 至 06 三个留白席位，空小节与休止符，第三席有朱砂小印。" width="896"></picture>
 
 **04 · 05 · 06** — 席位已留，尚未落笔。
 
@@ -72,6 +72,6 @@
 
 [个人网站](https://shisanerliu.party/) · [邮箱](mailto:twilight.20200927@gmail.com) · [B 站 · 落雪引逐辰](https://space.bilibili.com/525278916)
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/colophon-dark.svg?v=4"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/colophon-light.svg?v=4" alt="半轮落日与水波的个人徽记。" width="896"></picture></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/colophon-dark.svg?v=5"><img src="https://raw.githubusercontent.com/Lxyzc0927/Lxyzc0927/main/assets/colophon-light.svg?v=5" alt="半轮落日与水波的个人徽记。" width="896"></picture></div>
 
 <div align="center"><sub>自有项目采用 <a href="https://github.com/the-shop/mitnc">MITNC-1.0</a>（MIT + NO CLAUDE License）许可；<br>第三方代码、依赖与原始许可证声明仍按其各自条款执行。</sub></div>
